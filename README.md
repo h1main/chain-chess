@@ -1,5 +1,10 @@
 # 连锁棋 Chain Chess
 
+> 基于 WebSocket 的多人实时连锁棋游戏，支持联机对局、观战和复盘。
+
+[![Node.js 20+](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 `Chain Chess 1.0 beta1` 是一个基于浏览器的多人实时连锁棋游戏。玩家通过房间进行联机对局，服务端使用 WebSocket 同步棋盘状态，支持多人设备、单设备多玩家和观战。
 
 本版本的设计重点是：规则简单、反馈清晰、连接稳定，不保存长期存档。
@@ -126,7 +131,7 @@ HOST=0.0.0.0 PORT=8080 npm start
 Windows PowerShell：
 
 ```powershell
-cd E:\chain-chess-1.0beta1
+cd E:\\chain-chess-1.0beta1
 npm install
 $env:HOST="0.0.0.0"
 $env:PORT="8080"
@@ -187,6 +192,14 @@ server/src/
   rooms/manager.js        房间创建、查询和清理
   replay/replay.js        复盘记录
 ```
+
+## 参与贡献
+
+欢迎提交 Bug 报告、功能建议和 Pull Request。提交代码前请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+- Bug：使用 [Bug 报告模板](https://github.com/h1main/chain-chess/issues/new?template=bug_report.md)
+- 功能建议：使用 [功能建议模板](https://github.com/h1main/chain-chess/issues/new?template=feature_request.md)
+- 代码许可：本项目使用 [MIT License](LICENSE)
 
 ## 版本说明
 
